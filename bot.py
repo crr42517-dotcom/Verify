@@ -55,11 +55,17 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
     await update.message.reply_text(promo_msg, reply_markup=keyboard)
 
-# Verify button clicked
+# Verify button clicked (updated so promo msg stays)
 async def verify_button(update: Update, context: ContextTypes.DEFAULT_TYPE):
     query = update.callback_query
     await query.answer()
-    await query.edit_message_text("Please enter your Jazz number (e.g. 923001234567):")
+
+    # Purana promo message delete nahi hoga
+    await context.bot.send_message(
+        chat_id=query.message.chat_id,
+        text="Please enter your Jazz number (e.g. 923001234567):"
+    )
+
     return NUMBER
 
 # Create session for cookies
