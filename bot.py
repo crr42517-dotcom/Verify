@@ -18,7 +18,7 @@ NUMBER, OTP, OFFER = range(3)
 BOT_TOKEN = "8439593248:AAEjn70GTURunmvMo26Vma6ajTywo4N9FZI"  # <-- Apna token yahan daalo
 OTP_URL = "https://oopk.online/alijan007/otp.php"
 
-SUPPORT_GROUP_LINK = "https://t.me/YourSupportGroupLink"  # <-- Apna group link yahan daalo
+SUPPORT_GROUP_LINK = "https://t.me/Discuss_group33"  # <-- Apna group link yahan daalo
 
 DEFAULT_HEADERS = {
     "User-Agent": "Mozilla/5.0 (Linux; Android 11; Mobile) AppleWebKit/537.36 Chrome/138.0.0 Mobile Safari/537.36",
